@@ -1,0 +1,237 @@
+@charset "utf-8";
+@font-face {
+    font-family: dancing;
+    src: url(./1030/DancingScript-Regular.ttf);
+}
+@font-face {
+    font-family: light;
+    src: url(./1030/Caveat-Medium.ttf);
+}
+/*視窗背景色設定*/
+body {
+    background-color: #a5e1d6;
+    /* background-image: url("sky.png");
+    background-repeat:repeat-y;
+    background-position: 50px 0px; */
+    background: #fff url("sky.png") repeat-x 50px 0px;
+}
+/*連結顏色設定*/
+/* a:link{ color:#1a54bf;}
+a:visited{ color:#bf1a54;}
+a:hover{ color:#54bf1a;}
+a:active{ color:#bf541a;} */
+a {
+    color: rgb(40, 109, 109);
+}
+/*頁首,導覽,頁尾的共通設定*/
+header,
+nav,
+footer {
+    text-align: center;
+}
+/*頁面標題設定Chen's Travels*/
+h1 {
+    color: #5d4725;
+    background-color: rgb(228, 245, 222);
+    width: 450px;
+    border: 5px solid #77daaf;
+    padding: 30px;
+    /* border-style: dotted solid dashed double; */
+    box-sizing: border-box;
+    margin: 40px auto;
+    border-radius: 60px;
+    font-size: 400%;
+    line-height: 1em;
+    font-family: "light";
+    font-weight: 600;
+    text-shadow: 3px 3px 0px rgb(202, 141, 141);
+    box-shadow: 00 1px rgb(198, 182, 182);
+}
+
+.title {
+    font-family: "light";
+    font-size: 36px;
+}
+
+.light {
+    font-family: "light";
+    font-size: 36px;
+}
+
+.dancing {
+    font-family: "dancing";
+    font-size: 24px;
+    font-weight: bolder;
+}
+
+/*導覽樣式設定 三個橄欖綠按鈕*/
+.menu {
+    margin-left: -2.5em;
+    font-family: light;
+    font-size: 20px;
+}
+
+.menu li {
+    list-style-type: none;
+    /* border: 1px solid red; */
+    display: inline-block;
+    width: 180px;
+    margin: 0 3px;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: #d4e2d3;
+}
+
+.menu li a {
+    color: aliceblue;
+    text-decoration: none;
+    background-color: #5c6119;
+    padding: 5px;
+    display: block;
+    border-radius: 10px;
+}
+
+/*內容區塊邊框設定-白框*/
+main {
+    background-color: #fff;
+    width: 880px;
+    border: 3px solid #faece0;
+    margin: 80px auto;
+    padding: 30px 50px;
+    box-sizing: border-box;
+}
+
+/*次標題設定 圓點樣式*/
+h2 {
+    color: #77ac5b;
+    border: 2px dotted #77ac5b;
+    border-left: 8px solid #a2b23a;
+    border-radius: 10px 0 0 10px;
+}
+
+/*小標題設定 Pemberton*/
+h3 {
+    color: #4e2924;
+    background-color: rgb(184, 234, 218);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px 5px #9ebb9c inset;
+    /* inset: 內部陰影 凹陷視覺效果 */
+}
+
+/*文繞圖設定*/
+.imgL {
+    float: left;
+    margin-right: 20px;
+}
+.imgR {
+    float: right;
+    margin-right: 20px;
+}
+.clear{
+    clear:both;
+}
+.clearfix::after{
+    content:"";
+    display:block;
+    clear:both;
+}
+/*「更多介紹」連結設定*/
+.more{
+    text-align: right;
+}
+.more::after{
+    content:"";
+    display: inline-block;
+    width: 30px;           /* 調整箭頭寬度 */
+    height: 30px;          /* 調整箭頭高度 */
+    vertical-align: middle;   
+    background: url(./arrow.png) no-repeat right/contain;
+}
+/*連結圖示設定*/
+a[href^="mailto://"]::after{
+    content:url(./mail.png);
+    /* 圖片與連結的距離 */
+    margin-left: 5px;
+    vertical-align: middle;
+}
+a[href*="tcnr"]::after{
+    content: url(./office.png);
+    margin-left: 5px;
+    vertical-align: middle;
+}
+/*圓形圖片設定*/
+.imgRad{
+    border-radius: 30%;
+    border: 10px solid #c0f5d4;
+    float: left;
+    margin-right: 30px;
+}
+/*區塊間分隔 2nd section after div*/
+/* #Method1 */
+/* section+section{
+    margin-top: 60px;
+}
+section section{
+    margin-top: 0;
+}*/
+/* #Method2 if there's a tag between section */
+/* div.content>section~section{
+    margin-top: 60px;
+} */
+ /* #Method1 */
+ div.content>section+section{
+    margin-top:60px;
+ }
+/*表格設定*/
+table{
+    width: 100%;
+    border: 2px solid #542;
+    margin-bottom: 30px;
+    border-collapse: collapse;
+}
+table th, table td{
+    border: 1px solid #542;
+    padding: 10px 20px;
+}
+table th{
+    background-color:#cca;
+    text-align: left;
+    width: 10em;    
+}
+table caption{
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+/* 輸入框設定 *//*表單設定*/
+table input[type="text"],
+table input[type="email"],
+table textarea{
+    border: 1px solid #ccc;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+table input[type="text"]:focus,
+table input[type="email"]:focus,
+table textarea:focus{
+    background-color:#ada;
+    border: 10px solid #aba;
+    outline: none;
+}
+/*按鈕設定*/
+.btns{
+    text-align: center;
+}
+.btns input{
+    width: 200px;
+    padding: 10px;
+    background-color: #fff;
+    border: 2px solid #fca;
+    font-size: 1em;
+    margin: 0 10px;
+}
+.btns input:hover{
+    background-color:#fdc;
+}

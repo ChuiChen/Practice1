@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style_1.css">
+    <title>Introduction</title>
+    
+    <style>
+        table {
+            width: 100%;
+            border: 2px solid #dddddd;
+            margin-bottom: 30px;
+            border-collapse: collapse;
+        }
+        table th,
+        table td {
+            border: 1px solid #dddddd;
+            padding: 10px 20px;
+            }
+
+        table th {
+            background-color: #f2f2f2;
+        }
+
+        table caption {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+        table input[type="text"],
+        table input[type="email"],  
+        table textarea{
+            border: 1px solid;
+            padding: 10px;
+            width: 100%;
+            box-sizing: border-box;
+            font-size: 1em;
+        }
+        .btns {
+            text-align: center;
+        }
+
+        .btns input {
+            width: 200px;
+            padding: 10px;
+            background-color: #4CAF50;
+            border-radius: 5px;
+            color: white;
+            font-size: 1em;
+            margin:0 10px;
+        }
+
+        .btns input[type="reset"] {
+            background-color: #f44336;
+        }
+
+        .btns input:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+    <form>
+        <p><b>*Must filled</b></p>
+        <table>
+            <caption>Travallers information</caption>
+            <tr>
+                <th>Nickname*</th>
+                <td><input type="text" name="nickname" required></td>
+            </tr>
+            <tr>
+                <th>Age*</th>
+                <td>
+                    <select name="age">
+                        <option value="">Please select</option>
+                        <option value="under18">Under 18</option>
+                        <option value="18-30">18-30</option>
+                        <option value="31-50">31-50</option>
+                        <option value="51above">51 above</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <th>Gender*</th>
+                <td>
+                    <input type="radio" name="gender" value="male"> Male
+                    <input type="radio" name="gender" value="female" checked>Female
+                </td>
+            </tr>
+            <tr>
+                <th>Fovourite City</th>
+                <td>
+                    <input type="checkbox" name="favcity" value="Kyoto">Kyoto
+                    <input type="checkbox" name="favcity" value="Melbourne">Melbourne
+                    <input type="checkbox" name="favcity" value="Bangkok">Bangkok
+                    <input type="checkbox" name="favcity" value="Others">Others
+                </td>
+            </tr>
+            <tr>
+                <th>Photo*</th>
+                <td><input type="file"></td>
+            </tr>
+
+        </table>
+        <table >
+            <caption>Contact Information</caption>
+            <tr>
+                <th>Real name*</th>
+                <td><input type="text" name="name" required placeholder="last name and family name"> #Full name</td>
+            </tr>
+            <tr>
+                <th>E-mail*</th>
+                <td><input type="email" name="email" required placeholder="sample@gmail.com">#Format attention</td>
+            <tr>
+                <th>Message</th>
+                <td><textarea name="" id="" cols="30" rows="5"></textarea></td>
+            </tr>
+            </tr>
+        </table>
+        </div>
+        <div class="btns">
+            <section id="intro">
+                <input type="reset" value="RESET">
+                <input type="submit" value="SUBMIT">
+            </section>
+        </div>
+    </form>
+</body>
+<footer>
+    <p><small>Copyright © Chen's Memory Hall All Rights Reserved.</small></p>
+</footer>
